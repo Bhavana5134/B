@@ -1,3 +1,1 @@
-bhavana
-sjcit
-cse department
+git is a distributed version control system that is widely used

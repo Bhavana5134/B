@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+<title> styles </title>
+</head>
+<body>
+<h2>This is heading 2</h2>
+<hr class="l1">
+<h3>This is heading 3</h3>
+<hr class="l2">
+<p>This is paragraph<br>
+<span>This is span</span>
+</p>
+<hr id="l3">
+<div>this is a block</div>
+<br>
+<time datetime="2025-11-06">November 06,2025</time>
+<br>
+<img src="" alt="this is a image">
+<br>
+<br>
+<a href=""  target="black">SJCIT</a>
+</body>
+</html>
